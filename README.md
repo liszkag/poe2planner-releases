@@ -150,7 +150,7 @@ Change or turn off any of them in Settings → Hotkeys. Side mouse buttons work 
 
 ## What the app does on your computer
 
-- **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and, only when you press Alt+R at a reward or exchange window, a screenshot of the game. Screenshots are read on your PC and are not sent anywhere.
+- **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and screenshots of the game when you press Alt+R at a reward or exchange window. While the prices are shown it looks again after your clicks, key presses and scrolling, to see whether the window closed or changed. Screenshots are read on your PC and are not sent anywhere.
 - **Presses keys for you** only in answer to your own key press or click: copying an item, typing a saved search, switching stash tabs, sending `/hideout`.
 - **Searches the trade site** from your computer, within its limits. If you check many items quickly, you may have to wait a moment. The trade site's interface for this is not official, so Grinding Gear Games may change or block it.
 
