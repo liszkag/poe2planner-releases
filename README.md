@@ -106,7 +106,7 @@ It also keeps track of permanent rewards (passive points, resistances, Spirit), 
 
 ### 8. What sells
 
-Scans the trade site to show which modifiers make an item expensive: rares, crafting bases, jewels, breach amulets, uniques, tablets and Sanctum relics. Use it to decide what to pick up and what to craft.
+Scans the trade site to show which modifiers make an item expensive: rares, crafting bases, jewels, breach amulets, uniques, tablets and Sanctum relics. Jewels, uniques, tablets, relics and breach amulets show market data right away, without a scan of your own. Use it to decide what to pick up and what to craft.
 
 ### 9. The full planner (`Shift+Space`)
 
@@ -115,6 +115,7 @@ Scans the trade site to show which modifiers make an item expensive: rares, craf
 Everything from [poe2hub.com](https://www.poe2hub.com), one key away from the game:
 
 - **Builds:** passive tree, skills, equipment and calculated stats, with Path of Building import.
+- **Timeless jewels:** see what a Heroic Tragedy or Undying Hate does to your passives. On the game's passive tree, point at a notable inside the jewel's ring and press **Alt+R**: the app reads its new name for you.
 - **Crafting:** a bench to try crafts with estimated chances and cost before you spend currency.
 - **Search text:** a regex builder for your stash, vendors, waystones and tablets.
 - **Endgame:** atlas tree, Atlas Masters, Genesis tree and more.
@@ -136,7 +137,7 @@ Change or turn off any of them in Settings → Hotkeys. Side mouse buttons work 
 | `Ctrl+Q` | Price check |
 | `Alt+Q` | Quick market price |
 | `Alt+D` | Item info |
-| `Alt+R` | Ritual, Expedition and Currency Exchange |
+| `Alt+R` | Ritual, Expedition and Currency Exchange; a Timeless jewel's notable on the passive tree |
 | `Alt+E` | Copy a price note for the item |
 | `Alt+W` | Open the item's wiki page, trade search or planner page |
 | `Alt+F` | Saved regexes |
@@ -150,7 +151,7 @@ Change or turn off any of them in Settings → Hotkeys. Side mouse buttons work 
 
 ## What the app does on your computer
 
-- **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and screenshots of the game when you press Alt+R at a reward or exchange window. While the prices are shown it looks again after your clicks, key presses and scrolling, to see whether the window closed or changed. Screenshots are read on your PC and are not sent anywhere.
+- **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and screenshots of the game when you press Alt+R at a reward or exchange window or over the passive tree. While the prices are shown it looks again after your clicks, key presses and scrolling, to see whether the window closed or changed. Screenshots are read on your PC and are not sent anywhere.
 - **Presses keys for you** only in answer to your own key press or click: copying an item, typing a saved search, switching stash tabs, sending `/hideout`.
 - **Searches the trade site** from your computer, within its limits. If you check many items quickly, you may have to wait a moment. The trade site's interface for this is not official, so Grinding Gear Games may change or block it.
 
