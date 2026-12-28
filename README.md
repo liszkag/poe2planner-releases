@@ -1,13 +1,13 @@
-# PoE2 Planner: desktop app
+# PoE 2 Hub: desktop app
 
-A free Windows app for **Path of Exile 2**. Press a hotkey over an item and see what to list it for, without leaving the game. It also prices Ritual and Expedition rewards, helps with Currency Exchange orders, values your stash, times your maps and guides you through the campaign.
+A free Windows app for **Path of Exile 2**, earlier called PoE2 Planner. Press a hotkey over an item and see what to list it for, without leaving the game. It also prices Ritual and Expedition rewards, helps with Currency Exchange orders, values your stash, times your maps and guides you through the campaign.
 
 ### [⬇ Download the latest version](https://github.com/liszkag/poe2planner-releases/releases/latest)
 
 | File | Pick it when |
 |---|---|
-| `PoE2-Planner-Setup-….exe` | You want the normal install. It updates itself. |
-| `PoE2-Planner-Portable-….exe` | You don't want to install anything. You download new versions yourself. |
+| `PoE2-Hub-Setup-….exe` | You want the normal install. It updates itself. |
+| `PoE2-Hub-Portable-….exe` | You don't want to install anything. You download new versions yourself. |
 
 The planning tools also work in the browser, with nothing to install: **[poe2hub.com](https://www.poe2hub.com)**
 
@@ -32,7 +32,7 @@ The planning tools also work in the browser, with nothing to install: **[poe2hub
 
 ### 1. Price check (`Ctrl+Q`)
 
-<img src="images/price-check.png" width="440" alt="Price check card for a rare ring: List at 101 ex, what similar ones ask, and the listings found">
+<img src="images/price-check.png" width="440" alt="Price check card for a rare ring: List at 6 c, what similar ones ask, and the listings found">
 
 Point at an item and get **one price to list it at**. The app picks the modifiers that matter, searches the trade site and shows the similar listings behind the price.
 
@@ -98,7 +98,7 @@ The **Session & maps** view keeps the history: maps per hour, deaths, time by ma
 
 <img src="images/hud-campaign.png" width="440" alt="Line over the game: the campaign step to do now and the next one">
 
-What to do now and what comes next, for all six acts, shown over the game. **Most steps tick themselves** as you play. **Alt+V** ticks a step and **Alt+C** takes it back.
+What to do now, what comes next and how to get there, for all six acts, shown over the game. **Most steps tick themselves** as you play. **Alt+V** ticks a step and **Alt+C** takes it back; you can also set a key that skips a step.
 
 <img src="images/campaign.png" width="820" alt="Campaign checklist with the steps of act 1 and the permanent rewards">
 
@@ -110,7 +110,7 @@ Scans the trade site to show which modifiers make an item expensive: rares, craf
 
 ### 9. The full planner (`Shift+Space`)
 
-<img src="images/planner.png" width="820" alt="PoE2 Planner home page with currency rates, build import and all tools">
+<img src="images/planner.png" width="820" alt="PoE 2 Hub home page with currency rates, build import and all tools">
 
 Everything from [poe2hub.com](https://www.poe2hub.com), one key away from the game:
 
