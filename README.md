@@ -114,7 +114,7 @@ Scans the trade site to show which modifiers make an item expensive: rares, craf
 
 Everything from [poe2hub.com](https://www.poe2hub.com), one key away from the game:
 
-- **Builds:** passive tree, skills, equipment and calculated stats, with Path of Building import.
+- **Builds:** passive tree, skills, equipment and calculated stats, with Path of Building import. Save as many builds as you like, switch between them and back them up to a file.
 - **Timeless jewels:** see what a Heroic Tragedy or Undying Hate does to your passives. On the game's passive tree, point at a notable inside the jewel's ring and press **Alt+R**: the app reads its new name for you.
 - **Crafting:** a bench to try crafts with estimated chances and cost before you spend currency.
 - **Search text:** a regex builder for your stash, vendors, waystones and tablets.
