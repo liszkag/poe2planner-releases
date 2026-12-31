@@ -38,6 +38,7 @@ Point at an item and get **one price to list it at**. The app picks the modifier
 
 - Works for rares, uniques, currency, gems, waystones, tablets and more.
 - Tells you how sure it is. "Rough guide" means prices of such items vary a lot.
+- The card doesn't take the mouse or the keyboard from the game: point at the next item and press the key again, or move the pointer onto the card to use it.
 - **F** opens the filters if you want to choose the modifiers yourself, **R** checks again, and **Trade** opens the search on the trade site.
 - **Alt+Q** shows only the market price, in a small card and with no trade search.
 - **Alt+E** copies a price note for the item, ready to paste when you list it.
@@ -115,7 +116,7 @@ Scans the trade site to show which modifiers make an item expensive: rares, craf
 Everything from [poe2hub.com](https://www.poe2hub.com), one key away from the game:
 
 - **Builds:** passive tree, skills, equipment and calculated stats, with Path of Building import. Save as many builds as you like, switch between them, back them up to a file, and share one with a short link.
-- **Inventory:** your saved items and the items of builds you imported, in stash tabs like in the game. Paste an item you copied in game, or make your own, and see what it changes in your build.
+- **Inventory:** your saved items and the items of builds you imported or opened, in stash tabs like in the game. Paste an item you copied in game, or make your own, and see what it changes in your build.
 - **Timeless jewels:** enter the number on a Heroic Tragedy or Undying Hate to see every notable it gives and what it does to your DPS and EHP. **Best numbers** lists the ones that do the most for your build, each with a trade search. On the game's passive tree you can also point at a notable inside the jewel's ring and press **Alt+R**: the app reads its new name for you.
 - **Crafting:** a bench to try crafts with estimated chances and cost before you spend currency.
 - **Search text:** a regex builder for your stash, vendors, waystones and tablets.
@@ -127,7 +128,7 @@ Everything from [poe2hub.com](https://www.poe2hub.com), one key away from the ga
 - **Saved searches in game:** **Alt+F** types a saved regex into the stash or vendor search. **Alt+T** opens a saved trade search in your browser.
 - **Notifications** for whispers and players joining your hideout while you are in another window, for deaths in maps, and for new patch notes.
 - **Ctrl + mouse wheel** over the open stash switches tabs.
-- **F5** takes you to your hideout.
+- **F5** takes you to your hideout. You can also set keys for `/exit` and for up to five chat commands of your own, such as `/remaining`.
 
 ## Default hotkeys
 
@@ -153,12 +154,12 @@ Change or turn off any of them in Settings → Hotkeys. Side mouse buttons work 
 ## What the app does on your computer
 
 - **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and screenshots of the game when you press Alt+R at a reward or exchange window or over the passive tree. While the prices are shown it looks again after your clicks, key presses and scrolling, to see whether the window closed or changed. Screenshots are read on your PC and are not sent anywhere.
-- **Presses keys for you** only in answer to your own key press or click: copying an item, typing a saved search, switching stash tabs, sending `/hideout`.
+- **Presses keys for you** only in answer to your own key press or click: copying an item, typing a saved search, switching stash tabs, sending `/hideout` or another chat command you set a key for.
 - **Searches the trade site** from your computer, within its limits. If you check many items quickly, you may have to wait a moment. The trade site's interface for this is not official, so Grinding Gear Games may change or block it.
 
 ## Common problems
 
-- **Windows warns about an unknown publisher:** click *More info*, then *Run anyway*. Download the app only from this page.
+- **Windows warns about an unknown publisher:** click *More info*, then *Run anyway*. Download the app only from this page. Each release lists its files' SHA-256 and a link to their VirusTotal scan under "Check the files".
 - **Nothing shows over the game:** set the game to Windowed Fullscreen, click into the game, and press the hotkey again.
 - **A hotkey does nothing:** another program may be using it. Pick a different one in Settings → Hotkeys.
 - **Alt+R doesn't recognise the window:** the game has to be in English.
