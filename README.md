@@ -9,6 +9,8 @@ A free Windows app for **Path of Exile 2**, earlier called PoE2 Planner. Press a
 | `PoE2-Hub-Setup-….exe` | You want the normal install. It updates itself. |
 | `PoE2-Hub-Portable-….exe` | You don't want to install anything. You download new versions yourself. |
 
+**Every new version is scanned with VirusTotal.** Each file has its own link to the scan results, next to its SHA-256, under "Check the files" on the [release page](https://github.com/liszkag/poe2planner-releases/releases/latest).
+
 The planning tools also work in the browser, with nothing to install: **[poe2hub.com](https://www.poe2hub.com)**
 
 ## Quick start
