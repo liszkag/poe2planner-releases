@@ -1,6 +1,6 @@
 # PoE 2 Hub: desktop app
 
-A free Windows app for **Path of Exile 2**, earlier called PoE2 Planner. Press a hotkey over an item and see what to list it for, without leaving the game. It also prices Ritual and Expedition rewards, helps with Currency Exchange orders, values your stash, times your maps and guides you through the campaign.
+A free Windows app for **Path of Exile 2**, earlier called PoE2 Planner. Press a hotkey over an item and see what to list it for, without leaving the game. It also prices Ritual and Expedition rewards, helps with Currency Exchange orders, values your stash, also the Currency, Essence and league tabs, times your maps and guides you through the campaign.
 
 ### [⬇ Download the latest version](https://github.com/liszkag/poe2planner-releases/releases/latest)
 
@@ -24,7 +24,7 @@ The planning tools also work in the browser, with nothing to install: **[poe2hub
 1. [Price check](#1-price-check-ctrlq)
 2. [Ritual and Expedition reward prices](#2-ritual-and-expedition-reward-prices-altr)
 3. [Currency Exchange help](#3-currency-exchange-help-altr)
-4. [Stash value](#4-stash-value)
+4. [Stash value and special stash tabs](#4-stash-value-and-special-stash-tabs-altr)
 5. [Item info and dangerous waystones](#5-item-info-and-dangerous-waystones-altd)
 6. [Map timer and session history](#6-map-timer-and-session-history)
 7. [Campaign checklist](#7-campaign-checklist-altg)
@@ -67,7 +67,7 @@ This needs Windowed Fullscreen and the game in English.
 
 The same key at the Currency Exchange tells you **which numbers to type**. Hover Market Ratio and hold **Alt** while you press it: the app then reads the other sellers' orders too, so you can choose between a quick trade and a better price.
 
-### 4. Stash value
+### 4. Stash value and special stash tabs (`Alt+R`)
 
 <img src="images/stash-value.png" width="820" alt="Stash value table with asking price, market price and suggested price for each item">
 
@@ -79,6 +79,10 @@ See what everything you have listed for sale is worth, and which prices need a c
 - Tracks your profit while you play.
 
 It sees only **public and Merchant tabs**, because that is all the trade site shows. You can add other items by hand.
+
+**Special tabs:** open one in game and press **Alt+R**. Each tile gets the market price of one item, and a card lists what every stack is worth and the tab's total. Works for the Currency, Essences, Augments, Ritual, Breach, Fragments, Abyss, Expedition and Delirium tabs, without making them public.
+
+<img src="images/stash-tab.jpg" width="720" alt="Ritual stash tab with a price on each omen and a card with the worth of every stack and the tab's total">
 
 ### 5. Item info and dangerous waystones (`Alt+D`)
 
@@ -141,7 +145,7 @@ Change or turn off any of them in Settings → Hotkeys. Side mouse buttons work 
 | `Ctrl+Q` | Price check |
 | `Alt+Q` | Quick market price |
 | `Alt+D` | Item info |
-| `Alt+R` | Ritual, Expedition and Currency Exchange; a Timeless jewel's notable on the passive tree |
+| `Alt+R` | Ritual, Expedition, Currency Exchange and special stash tabs; a Timeless jewel's notable on the passive tree |
 | `Alt+E` | Copy a price note for the item |
 | `Alt+W` | Open the item's wiki page, trade search or planner page |
 | `Alt+F` | Saved regexes |
@@ -155,7 +159,7 @@ Change or turn off any of them in Settings → Hotkeys. Side mouse buttons work 
 
 ## What the app does on your computer
 
-- **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and screenshots of the game when you press Alt+R at a reward or exchange window or over the passive tree. While the prices are shown it looks again after your clicks, key presses and scrolling, to see whether the window closed or changed. Screenshots are read on your PC and are not sent anywhere.
+- **Reads** the item you point at (it presses Ctrl+C for you), the game's log file, and screenshots of the game when you press Alt+R at a reward or exchange window, on a special stash tab or over the passive tree. While the prices are shown it looks again after your clicks, key presses and scrolling, to see whether the window closed or changed. Screenshots are read on your PC and are not sent anywhere.
 - **Presses keys for you** only in answer to your own key press or click: copying an item, typing a saved search, switching stash tabs, sending `/hideout` or another chat command you set a key for.
 - **Searches the trade site** from your computer, within its limits. If you check many items quickly, you may have to wait a moment. The trade site's interface for this is not official, so Grinding Gear Games may change or block it.
 
